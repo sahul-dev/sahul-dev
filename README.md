@@ -37,7 +37,7 @@
 ### 📈 Current Focus
 - 🎯 **DSA:** Finishing Striver's A-Z (Trees & Dynamic Programming).
 - 🏗️ **Projects:** Scaling a full-stack Java application for 10k+ concurrent transactions.
-- 🎓 **Education:** Final Semester B.Sc. CS & prepping for Distance MCA.
+- 🎓 **Education:** B.Sc. CS & prepping for Distance MCA.
 
 ---
 
